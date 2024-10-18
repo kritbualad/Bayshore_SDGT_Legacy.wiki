@@ -78,3 +78,32 @@ ip to `localhost`
 database_name to `Your Database Name`
 
 Then **Save**
+
+### Step 4: Open Server Bayshore
+
+Open `CMD` on folder **Bayshore**
+
+Then run
+
+`yarn prisma generate`
+
+and
+
+`yarn prisma migrate deploy`
+
+Finally, then type `yarn dev` where you open `CMD` in the **Bayshore** folder.
+
+### Step 5: Connecting to Bayshore SDGT
+Open **segatools.ini** under [dns] set the default= to your IPV4, then save and close. (your IP4V will normally be 192.168.X.X)
+
+default=192.168.X.X
+
+Follow the **serverIp Bayshore**
+
+
+### Step 6: Launch Game Bayshore Servers
+
+**Bayshore**
+
+Go to the **Bayshore** folder, then open `CMD` and type the command
+`yarn dev`. (If you don't open CMD, you can also press **start.bat** in **Bayshore** folder.)
