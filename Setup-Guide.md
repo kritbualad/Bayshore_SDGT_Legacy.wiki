@@ -32,3 +32,7 @@ Download [Bayshore SDGT Legacy](https://github.com/kritbualad/Bayshore_SDGT_Lega
 _You can also use kritbualad Fork._
 
 Press the green **Code** button, then press **Download ZIP**.
+
+Clone Bayshore repository into a directory of your choice.
+Afterwards, copy **config.example.json** to **config.json**, and open it in your favorite text editor.
+Change its contents to match your environment.
