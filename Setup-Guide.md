@@ -49,6 +49,8 @@ regionId : **Optional**
 
 serverIp : IPv4 Address check `CMD` > `ipconfig` Example **192.168.X.X**
 
+newCardsBanned : `1` to `0`
+
 Open `CMD` on folder **Bayshore**
 Then, run `yarn install` to install the necessary dependencies.
 
