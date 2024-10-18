@@ -66,15 +66,7 @@ Open **pgAdmin 4** go to **Servers** > Right Click **PostgreSQL** > **Properties
 Example:
 
 POSTGRES_URL=postgres://**username**:**password**@**ip**:5432/**database_name**
-ALLNET_PORT=80
-VERSUS_PORT=81
-P2P_PORT=84
-WEBHOOK_ID_SERVER_LOGS=
-WEBHOOK_TOKEN_SERVER_LOGS=
-WEBHOOK_ID_SERVER_ERROR_LOGS=
-WEBHOOK_TOKEN_SERVER_ERROR_LOGS=
-WEBHOOK_ID_TA_LOGS=
-WEBHOOK_TOKEN_TA_LOGS=
-WEBHOOK_ID_BUNTA_LOGS=
-WEBHOOK_TOKEN_BUNTA_LOGS=
 
+username : postgres
+
+password : **Enter the password you installed**
