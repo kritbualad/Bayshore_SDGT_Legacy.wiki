@@ -17,5 +17,5 @@ Do this in case things go wrong.
 
 ### Step 0: Setting up development tools
 
-Node.js
+**Node.js**
 Download and install Node.js once installed. Open a command prompt and type the command `npm i -g yarn` to install the Yarn package manager.
