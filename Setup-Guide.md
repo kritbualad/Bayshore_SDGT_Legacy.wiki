@@ -23,9 +23,12 @@ Download and install Node.js once installed. Open a command prompt and type the 
 
 ### Step 1: Download segatools + Packages
 [SEGAguide SDGT](https://gitea.tendokyu.moe/Dniel97/SEGAguide/wiki/SDGT)
+
 How to install follow to SEGAguide
 
 ### Step 2: Setting Bayshore itself
 Download [Bayshore SDGT Legacy](https://github.com/kritbualad/Bayshore_SDGT_Legacy)
-You can also use kritbualad Fork.
+
+_You can also use kritbualad Fork._
+
 Press the green **Code** button, then press **Download ZIP**.
