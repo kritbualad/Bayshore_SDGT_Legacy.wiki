@@ -1,1 +1,1 @@
-### Coming Soon
+### How to Setup Bayshore Server on your Own Computer for Initial D The Arcade 2021
