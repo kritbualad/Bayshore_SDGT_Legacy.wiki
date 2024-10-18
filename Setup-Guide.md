@@ -107,3 +107,16 @@ Follow the **serverIp Bayshore**
 
 Go to the **Bayshore** folder, then open `CMD` and type the command
 `yarn dev`. (If you don't open CMD, you can also press **start.bat** in **Bayshore** folder.)
+
+**Launch Game**
+
+Launch **start.bat** in **App\DAC\AMDaemon** (without admin rights)
+
+**Note:** First time launch will take a while to load, you will be on **Initializing…** screen for a while, but if it seems to be going on for more than 5 min, try closing the game and relaunch it, if it still taking more than 5 min **ALT+TAB** to **inject.exe**, scroll to the top and see if there are any errors.
+
+Have fun 😁 (press **F3** to add coins)
+
+When on the screen to use aime card, just hold **Enter** (on keyboard) for a few seconds.
+
+### Enjoy!!!
+
