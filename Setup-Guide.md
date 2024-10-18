@@ -38,11 +38,16 @@ Afterwards, copy `config.example.json` to `config.json`, and open it in your fav
 Change its contents to match your environment.
 
 shopName : **Your server name**
+
 timeReleaseId : **Your server name**
-country : **Enter the desired country** Example IDN , THA , SGP , KHM , AUS , KOR
+
+country : **Enter the desired country** Example `IDN` , `THA` , `SGP` , `KHM` , `AUS` , `KOR` , `USA`
+
 placeId : **Optional**
+
 regionId : **Optional**
-serverIp : IPv4 Address check `CMD` > `ipconfig` Example 192.168.X.X
+
+serverIp : IPv4 Address check `CMD` > `ipconfig` Example **192.168.X.X**
 
 Open `CMD` on folder **Bayshore**
 Then, run `yarn install` to install the necessary dependencies.
