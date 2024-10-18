@@ -4,4 +4,4 @@ Bayshore SDGT is a custom server reimplementation for Initial D The Arcade 2021 
 
 This page will not help you with obtaining a copy of the game. You must do that yourself.
 
-**Instructions: Do not allow Post, Upload Video/Live Stream/Screenshot Gameplay in Public on YouTube, Facebook, Instagram, Bilibili, Tiktok, Twitch, Twitter/X, Meta, Kick, Reddit, Dailymotion, or on Social Media etc. (except Unlisted/Friends is okay).**
+### Instructions: Do not allow Post, Upload Video/Live Stream/Screenshot Gameplay in Public on YouTube, Facebook, Instagram, Bilibili, Tiktok, Twitch, Twitter/X, Meta, Kick, Reddit, Dailymotion, or on Social Media etc. (except Unlisted/Friends is okay).
