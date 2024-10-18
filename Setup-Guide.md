@@ -65,8 +65,16 @@ Open **pgAdmin 4** go to **Servers** > Right Click **PostgreSQL** > **Properties
 
 Example:
 
+Open **.env** with notepad.
+
 POSTGRES_URL=postgres://**username**:**password**@**ip**:5432/**database_name**
 
-username : postgres
+username to `postgres`
 
-password : **Enter the password you installed**
+password to **Enter the password you installed**
+
+ip to `localhost`
+
+database_name to `Your Database Name`
+
+Then **Save**
