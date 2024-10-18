@@ -51,3 +51,30 @@ serverIp : IPv4 Address check `CMD` > `ipconfig` Example **192.168.X.X**
 
 Open `CMD` on folder **Bayshore**
 Then, run `yarn install` to install the necessary dependencies.
+
+### Step 3: PostgreSQL
+
+Install **PostgreSQL** Press **Next** Will force you to enter a **password**. and press **Install** until complete.
+
+Open **pgAdmin 4** Enter the password you installed. press **OK**
+
+Open the Bayshore folder.
+then copy `.env.example` to `.env` open with Notepad
+
+Open **pgAdmin 4** go to **Servers** > Right Click **PostgreSQL** > **Properties** > **Connection**
+
+Example:
+
+POSTGRES_URL=postgres://**username**:**password**@**ip**:5432/**database_name**
+ALLNET_PORT=80
+VERSUS_PORT=81
+P2P_PORT=84
+WEBHOOK_ID_SERVER_LOGS=
+WEBHOOK_TOKEN_SERVER_LOGS=
+WEBHOOK_ID_SERVER_ERROR_LOGS=
+WEBHOOK_TOKEN_SERVER_ERROR_LOGS=
+WEBHOOK_ID_TA_LOGS=
+WEBHOOK_TOKEN_TA_LOGS=
+WEBHOOK_ID_BUNTA_LOGS=
+WEBHOOK_TOKEN_BUNTA_LOGS=
+
