@@ -37,11 +37,14 @@ How to install follow to SEGAguide
 ***
 
 ### Step 2: Setting Bayshore itself
+
+**Original : [https://github.com/shiroikitsu8/Bayshore_sdgt_legacy](https://github.com/shiroikitsu8/Bayshore_sdgt_legacy)**
+
+or
+
 Download [Bayshore SDGT Legacy](https://github.com/kritbualad/Bayshore_SDGT_Legacy)
 
 _You can also use kritbualad Fork._
-
-**Original : [https://github.com/shiroikitsu8/Bayshore_sdgt_legacy](https://github.com/shiroikitsu8/Bayshore_sdgt_legacy)**
 
 Press the green **Code** button, then press **Download ZIP**.
 
