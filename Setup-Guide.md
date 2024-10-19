@@ -1,5 +1,7 @@
 ### How to Setup Bayshore Server on your Own Computer for Initial D The Arcade 2021
 
+***
+
 ### Requirements
 
 Download
@@ -11,9 +13,13 @@ Some new versions do not support running server.
 
 [PostgreSQL](https://www.postgresql.org/) 
 
+***
+
 ### Step -1: Back up your Initial D The Arcade 2021 folder
 
 Do this in case things go wrong.
+
+***
 
 ### Step 0: Setting up development tools
 
@@ -21,10 +27,14 @@ Node.js
 
 Download and install Node.js once installed. Open a command prompt and type the command `npm i -g yarn` to install the Yarn package manager.
 
+***
+
 ### Step 1: Download segatools + Packages
 [SEGAguide SDGT](https://gitea.tendokyu.moe/Dniel97/SEGAguide/wiki/SDGT)
 
 How to install follow to SEGAguide
+
+***
 
 ### Step 2: Setting Bayshore itself
 Download [Bayshore SDGT Legacy](https://github.com/kritbualad/Bayshore_SDGT_Legacy)
@@ -54,6 +64,8 @@ newCardsBanned : `1` to `0`
 Open `CMD` on folder **Bayshore**
 Then, run `yarn install` to install the necessary dependencies.
 
+***
+
 ### Step 3: PostgreSQL
 
 Install **PostgreSQL** Press **Next** Will force you to enter a **password**. and press **Install** until complete.
@@ -81,6 +93,8 @@ database_name to `Your Database Name`
 
 Then **Save**
 
+***
+
 ### Step 4: Open Server Bayshore
 
 Open `CMD` on folder **Bayshore**
@@ -95,6 +109,8 @@ and
 
 Finally, then type `yarn dev` where you open `CMD` in the **Bayshore** folder.
 
+***
+
 ### Step 5: Connecting to Bayshore SDGT
 Open **segatools.ini** under [dns] set the default= to your IPV4, then save and close. (your IP4V will normally be 192.168.X.X)
 
@@ -102,6 +118,7 @@ default=192.168.X.X
 
 Follow the **serverIp Bayshore**
 
+***
 
 ### Step 6: Launch Game Bayshore Servers
 
